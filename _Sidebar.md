@@ -5,6 +5,10 @@
 #### Historias de usuario
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
 ------------
+#### Requisitos No Funcionales
+* [Requisitos No funcionales](Requisitos-No-funcionales)
+* [Quality of Service](QoS)
+------------
 #### Diseño
 * [Diseño lógico de la solución](Diseño-lógico-de-la-solución)
 * [Diseño físico de la solución](Diseño-físico-de-la-solución)

@@ -15,7 +15,7 @@
 * [F03 Historias de usuario detalladas](historias-de-usuario-detalladas)
 ------------
 #### Flujo de trabajo
-* [Acuerdos de equipo](Acuerdos de equipo)
+* [Acuerdos de equipo](Acuerdos-de-equipo)
 ------------
 #### Retrospectiva
 * [Retrospectiva](Retrospectiva)

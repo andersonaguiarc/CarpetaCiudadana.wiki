@@ -2,7 +2,7 @@
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   | **Responsable** |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-| HU001             | Registro de ciudadanos en el sistema       | Como ciudadano, quiero registrarme en el sistema a través de un operador privado, para poder acceder a mi Carpeta Ciudadana y almacenar mis documentos. | dev1            |
+| [HU001](HU001)             | Registro de ciudadanos en el sistema       | Como ciudadano, quiero registrarme en el sistema a través de un operador privado, para poder acceder a mi Carpeta Ciudadana y almacenar mis documentos. | dev1            |
 | HU002             | Verificación de identidad                  | Como operador, quiero verificar la identidad del ciudadano a través de la Registraduría, para asegurarme de que la persona que se registra es quien dice ser. | dev1            |
 | HU003             | Creación de una carpeta para cada ciudadano| Como ciudadano registrado, quiero tener una carpeta personal en el sistema, para almacenar mis documentos importantes de forma segura y accesible.   | dev1            |
 | HU004             | Notificación de acciones de autorización   | Como ciudadano, quiero que se me notifique cuando otro operador o una entidad privada requiera una autorización de transferencia de mis documentos de mi Carpeta Ciudadana. | dev1            |

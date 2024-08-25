@@ -1,4 +1,4 @@
-##Catálogo de componentes de Carpeta Ciudadana
+### Catálogo de componentes de Carpeta Ciudadana
 
 **Aplicaciones de tipo cliente (FE)**
 

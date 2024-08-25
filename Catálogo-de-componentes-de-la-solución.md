@@ -1,1 +1,2 @@
-A continuación se detalla el listado de componentes identificados y su respectiva descripción
+**Catálogo de componentes de Carpeta Ciudadana**
+

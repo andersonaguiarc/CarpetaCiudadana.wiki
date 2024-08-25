@@ -28,6 +28,7 @@
 | BIZ03 | Documents | Encargado de la gestión de negocio de los documentos cargados por el ciudadano, así como la solicitud de certificación de documentos del usuario ante GovCarpeta |
 | BIZ04 | DocumentsRequests | Encargado de recibir las solicitudes de documentos certificados desde terceros para un ciudadano |
 | BIZ05 | EmailDocuments | Encargado de recibir los documentos que son enviados por medio de correo electrónico a la carpeta del ciudadano. Recibe los documentos desde el MailServer y los envía al servicio de Documents |
+| BIZ06 | Operators | Microservicio que entrega los recursos de cada operador requeridos para interoperar con ellos desde el front u otros microservicios en caso de que aplique  |
 | DB01 | Citizens | Base de datos de del microservicio Citizens |
 | DB02 | Documents | Base de datos del microservicio Documents |
 | DB03 | Requests | Base de datos del microservicio DocumentsRequests |

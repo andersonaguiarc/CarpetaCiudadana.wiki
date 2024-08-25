@@ -19,7 +19,7 @@
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | EXP01 | RegistrationsExperience | Servicio que se encarga de recibir la solicitud de registro de un ciudadano desde el frontend, el cual orquesta que se registre el ciudadano en el sistema de identidad federado por medio del servicio AuthMicroservice y que se registre el ciudadano en nuestro sistema por medio del servicio Citizens |
 
-** Servicios de negocio (BIZ)**
+** Servicios de negocio (BIZ) **
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -45,13 +45,13 @@
 | WOR06 | UpdateCitizenToDocumentsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Documents. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |
 | WOR07 | UpdateCitizenToRequestsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Requests. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |
 
-** Servicios de identidad externos (ESI)**
+** Servicios de identidad externos (ESI) **
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | ESI01 | IdentityService | Sistema federado de identidad para gestionar la autenticación y generación de sesiones de usuario (tokens). También expone el servicio de JWK para la validación de los tokens de sesión por medio del API Gateway |
 
-** Servicios técnicos (TSV)**
+** Servicios técnicos (TSV) **
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 | TSV03 | EmailService | Servicio que lee el tópico donde se encolan las solicitudes de envío de mensajes por medio de correo electrónico. Se encarga de enviar los correos por medio de un proveedor externo |
 | TOP07 | SendEmailNotification | Tópico que recibe las solicitudes internas de envío de correos electrónicos |
 
-** Servicios externos (ESV)**
+** Servicios externos (ESV) **
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|

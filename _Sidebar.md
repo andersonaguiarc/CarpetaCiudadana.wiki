@@ -10,6 +10,7 @@
 * [Quality of Service](QoS)
 ------------
 #### Diseño
+* [Catálogo de componentes de la solución](Catálogo-de-componentes-de-la-solución)
 * [Diseño lógico de la solución](Diseño-lógico-de-la-solución)
 * [Diseño físico de la solución](Diseño-físico-de-la-solución)
 ------------

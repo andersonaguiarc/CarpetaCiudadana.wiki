@@ -7,3 +7,12 @@
 |                         |  *  HU003: Notificación de nuevo ciudadano |
 |                         |  *  HU004: Creación de una carpeta para cada ciudadano |
 | Versión                 | 1.0   |
+
+
+| Identificador           | EPC002                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Notificaciones | 
+| Descripción             | Épica que agrupa las HU correspondientes a la notificación de eventos al ciudadano. | 
+| Historias de Usuario    |  *  HU005: Notificación de acciones de autorización  |
+|                         |  *  HU006: Notificación al ciudadano  |
+| Versión                 | 1.0   |

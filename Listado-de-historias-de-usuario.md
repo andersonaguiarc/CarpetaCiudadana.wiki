@@ -1,4 +1,4 @@
-### Historias de Usuario Carpeta Ciudadana
+### Historias de Usuario Carpeta Ciudadana (clic en cada identificador de la HU para ver los criterios de aceptación)
 
 | **Identificador** | **Nombre**                                 | **Descripción**                                                                                                                                   | **Responsable** |
 |-------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|

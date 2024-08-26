@@ -1,4 +1,3 @@
-# Requisitos No Funcionales - Carpeta Ciudadana
 ## A continuación se presentan los atributos de calidad identificados así como un mapeo de cada RNF y su respectivo QoS 
 
 |Atributo de calidad|RNF|Descripcion|QoS|

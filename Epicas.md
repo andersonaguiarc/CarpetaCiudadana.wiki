@@ -16,3 +16,12 @@
 | Historias de Usuario    |  *  HU005: Notificación de acciones de autorización  |
 |                         |  *  HU006: Notificación al ciudadano  |
 | Versión                 | 1.0   |
+
+
+| Identificador           | EPC003                    | 
+|-------------------------|--------------------------------| 
+| Nombre                  | Gestión de documentos | 
+| Descripción             | Épica que agrupa las HU correspondientes a la carga, descarga, transferencia o eliminación de documentos. | 
+| Historias de Usuario    |  *  HU007: Almacenamiento de documentos  |
+|                         |  *    |
+| Versión                 | 1.0   |

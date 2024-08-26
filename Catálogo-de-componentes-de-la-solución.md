@@ -41,7 +41,7 @@
 | WOR01 | CitizenToReportWorker | Se encarga de procesar el tópico de CitizenToReport, solicitando a Citizens que ejecute el reporte del ciudadano a GovCarpeta |
 | WOR02 | CitizenToRegisterWorker | Se encarga de procesar las solicitudes de registro de ciudadanos pendiente, cuando el microservicio de Citizens entra en disponibilidad luego de una caida |
 | WOR03 | TransferCitizenWorker | Encargado de procesar el topico de resiliencia CitizenToDeleteAndTransfer cuando el servicio de Citizens responda, para enviarlo a procesar en CitizensTransfers |
-| WOR04 | TransferCitizenWorker | Encargado de procesar el topico de resiliencia CitizenToTransferDocuments cuando el servicio de Documents responda, para enviarlo a procesar en CitizensTransfers |
+| WOR04 | TransferCitizenDocumentsWorker | Encargado de procesar el topico de resiliencia CitizenToTransferDocuments cuando el servicio de Documents responda, para enviarlo a procesar en CitizensTransfers |
 | WOR05 | ExternalCitizenWorker | Encargado de escuchar el tópico ExternalCitizenToRegister y enviar el procesamiento de transferencias (recepción) de ciudadanos al microservicio CitizensTransfers |
 | WOR06 | UpdateCitizenToDocumentsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Documents. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |
 | WOR07 | UpdateCitizenToRequestsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Requests. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |

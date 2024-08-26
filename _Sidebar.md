@@ -7,7 +7,6 @@
 ------------
 #### Requisitos No Funcionales
 * [Requisitos No funcionales](Requisitos-No-funcionales)
-* [Quality of Service](QoS)
 ------------
 #### Diseño
 * [Catálogo de componentes de la solución](Catálogo-de-componentes-de-la-solución)

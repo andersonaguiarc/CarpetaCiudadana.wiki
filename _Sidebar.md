@@ -2,7 +2,7 @@
 * [Enunciado del proyecto](Enunciado-del-proyecto)
 * [Modelo conceptual](Modelo-conceptual)
 ------------
-#### Historias de usuario
+#### Requisitos Funcionales - Historias de usuario
 * [Épicas](Epicas)
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
 ------------

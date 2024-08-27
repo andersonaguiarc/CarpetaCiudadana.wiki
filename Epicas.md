@@ -2,7 +2,7 @@
 |-------------------------|--------------------------------| 
 | Nombre                  | Gestión de ciudadanos | 
 | Descripción             | Épica que agrupa las HU correspondientes a la gestión de ciudadanos en el sistema. Desde su registro hasta la transferencia a otro operador. | 
-| Historias de Usuario    |  *  [HU001](../HU001): Registro de ciudadanos en el sistema  |
+| Historias de Usuario    |  *  [HU001](HU001): Registro de ciudadanos en el sistema  |
 |                         |  *  [HU002](../HU002): Verificación de identidad  |
 |                         |  *  [HU003](../HU003): Notificación de nuevo ciudadano |
 |                         |  *  [HU004](../HU004): Creación de una carpeta para cada ciudadano |

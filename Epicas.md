@@ -1,11 +1,12 @@
 | Identificador           | EPC001                    | 
 |-------------------------|--------------------------------| 
-| Nombre                  | Registro de ciudadanos | 
-| Descripción             | Épica que agrupa las HU correspondientes al registro de nuevos ciudadanos en el sistema. | 
+| Nombre                  | Gestión de ciudadanos | 
+| Descripción             | Épica que agrupa las HU correspondientes a la gestión de ciudadanos en el sistema. Desde su registro hasta la transferencia a otro operador. | 
 | Historias de Usuario    |  *  HU001: Registro de ciudadanos en el sistema  |
 |                         |  *  HU002: Verificación de identidad  |
 |                         |  *  HU003: Notificación de nuevo ciudadano |
 |                         |  *  HU004: Creación de una carpeta para cada ciudadano |
+|                         |  *  HU011: Cambio de operador |
 | Versión                 | 1.0   |
 
 

@@ -38,6 +38,7 @@
 | TOP04 | ExternalCitizenToRegister | Tópico que se encarga de recibir las solicitudes en estrategia pub/sub para la transferencia de ciudadanos desde operadores terceros al nuestro |
 | TOP05 | CitizenToDeleteAndTransfer | Tópico de resiliencia para cuando ocurre un error en la trasferencia de ciudadanos desde nosotros a otro operador. Este está enfocado para registrar la solicitud de transferencia si el servicio de Citizens, que es el primero que se invoca, está fuera de operación.  |
 | TOP06 | CitizenToTransferDocuments | Tópico de resiliencia para cuando ocurre un error en la trasferencia de ciudadanos desde nosotros a otro operador. Este está enfocado para registrar la solicitud de transferencia si el servicio de Documents está caido. Se requiere, puesto que si está caido Documents, en este punto ya se ha realizado la desvinculación desde carpeta ciudadana por medio de Citizens. En este topico se envia la solicitud de transferencia con todos los metadatos del ciudadano que deben ser enviados al operador tercero |
+| TOP07 | DocumentoToCertificate | Encargado de recibir las solicitudes de certificar documentos en caso de que carpeta ciudadana o files estén caidos y se deba enviar a certificar un documento. Es un tópico de resiliencia | 
 | WOR01 | CitizenToReportWorker | Se encarga de procesar el tópico de CitizenToReport, solicitando a Citizens que ejecute el reporte del ciudadano a GovCarpeta |
 | WOR02 | CitizenToRegisterWorker | Se encarga de procesar las solicitudes de registro de ciudadanos pendiente, cuando el microservicio de Citizens entra en disponibilidad luego de una caida |
 | WOR03 | TransferCitizenWorker | Encargado de procesar el topico de resiliencia CitizenToDeleteAndTransfer cuando el servicio de Citizens responda, para enviarlo a procesar en CitizensTransfers |
@@ -45,6 +46,7 @@
 | WOR05 | ExternalCitizenWorker | Encargado de escuchar el tópico ExternalCitizenToRegister y enviar el procesamiento de transferencias (recepción) de ciudadanos al microservicio CitizensTransfers |
 | WOR06 | UpdateCitizenToDocumentsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Documents. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |
 | WOR07 | UpdateCitizenToRequestsWorker | Encargado de leer el tópico que entregue los mensajes de datos que sincronizan los cambios en un ciudadano y almacenarlos en la base de datos Requests. Escucha al fan out que se exponga desde el tópico CitizenToUpdate |
+| WOR08 | ProcessDocumentsToCertificate | Encargado de procesar el tópico de reciliencia DocumentoToCertificate cuando el servicio dependiente se encuentre disponible |
 
 **Servicios de identidad externos (ESI)**
 

@@ -1,4 +1,5 @@
-## A continuación se presentan los atributos de calidad identificados así como un mapeo de cada RNF y su respectivo QoS 
+## A continuación se presentan los atributos de calidad identificados así como un mapeo de cada RNF y su respectivo QoS
+_Nota: por organización de la información se decide como equipo presentar una sola tabla que relaciona los atributos de calidad identificados, los Requisitos No Funcionales asociados y las métricas o QoS de cada RNF._
 
 |Atributo de calidad|RNF|Descripcion|QoS|
 |:----|:----|:----|:----|

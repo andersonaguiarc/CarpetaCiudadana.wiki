@@ -24,4 +24,6 @@
 | Descripción             | Épica que agrupa las HU correspondientes a la carga, descarga, transferencia o eliminación de documentos. | 
 | Historias de Usuario    |  *  HU007: Almacenamiento de documentos  |
 |                         |  *  HU008: Empaquetamiento de documentos  |
+|                         |  *  HU009: Transferencia de documentos  |
+|                         |  *  HU010: Solicitud de documentos  |
 | Versión                 | 1.0   |

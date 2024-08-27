@@ -6,7 +6,7 @@
 * [Épicas](Epicas)
 * [Listado de historias de usuario](Listado-de-historias-de-usuario)
 ------------
-#### Requisitos No Funcionales
+#### Requisitos No Funcionales - QoS
 * [Requisitos No funcionales](Requisitos-No-funcionales)
 ------------
 #### Diseño

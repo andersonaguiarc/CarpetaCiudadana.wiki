@@ -14,6 +14,7 @@
 * [Catálogo de componentes de la solución](Catálogo-de-componentes-de-la-solución)
 * [Diseño de componentes de la solución](Diseño-lógico-de-la-solución)
 * [Diseño operacional de la solución](Diseño-físico-de-la-solución)
+* [Diseño de secuencia de la solución](Diseño-de-secuencia-de-la-solución)
 * [Diagramas en formato editable](Diagramas-en-formato-editable)
 ------------
 #### Formatos

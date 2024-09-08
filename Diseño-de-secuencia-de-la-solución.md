@@ -12,4 +12,11 @@
 
 ![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Transfer to another operator](https://github.com/user-attachments/assets/d541a85c-5bc9-4949-8dc8-b770b5c3b689)
 
+### Recepción de ciudadanos desde otro proveedor
+
+![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Receive transfered citizen](https://github.com/user-attachments/assets/87fa7820-48e4-4d3b-8615-9c6c7b2e9959)
+
+
+
+
 

@@ -17,7 +17,8 @@
 
 ![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Receive transfered citizen](https://github.com/user-attachments/assets/87fa7820-48e4-4d3b-8615-9c6c7b2e9959)
 
+### Confirmación de transferencia de ciudadano desde otro operador (cuando el tercero nos confirma que ha registrado el usuario)
 
-
+![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Citizen transfer confirmation from another operator](https://github.com/user-attachments/assets/51fb62aa-ebc7-40a1-a528-3293239c3db3)
 
 

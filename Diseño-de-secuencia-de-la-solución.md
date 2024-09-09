@@ -2,7 +2,8 @@
 
 ### Registro de ciudadanos
 
-![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Citizen Registration](https://github.com/user-attachments/assets/93c31f9d-0441-4c86-ac2b-634071de99b4)
+![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Sequence - Citizen Registration](https://github.com/user-attachments/assets/b4b008ce-f31e-4eec-bc2b-a6b0434de260)
+
 
 ### Certificación de documentos
 

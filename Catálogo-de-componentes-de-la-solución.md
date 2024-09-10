@@ -1,4 +1,4 @@
-### Catálogo de componentes de Carpeta Ciudadana
+### Catálogo de componentes de Carpeta Ciudadana donde se reflejan de manera clara los Microservicios y sus responsabilidades
 
 **Aplicaciones de tipo cliente (FE)**
 

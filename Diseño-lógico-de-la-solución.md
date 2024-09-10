@@ -1,1 +1,1 @@
-![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Components - Microservices Hub](https://github.com/user-attachments/assets/ebc40b6a-d511-41f8-a9d6-c9bca7a1148e)
+![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Components - Microservices Hub (1)](https://github.com/user-attachments/assets/60776e99-6b63-4bd5-8631-8757867c4b12)

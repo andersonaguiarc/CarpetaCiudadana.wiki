@@ -17,6 +17,7 @@
 * [Diseño de secuencia de la solución](Diseño-de-secuencia-de-la-solución)
 * [Diseño de despliegue técnico de la solución](Diseño-de-despliegue-técnico-de-la-solución)
 * [Diagramas en formato editable](Diagramas-en-formato-editable)
+* [Decisiones de arquitectura](Decisiones-de-arquitectura)
 ------------
 #### Formatos
 * [F01 Glosario](Glosario)

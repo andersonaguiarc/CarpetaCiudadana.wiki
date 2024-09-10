@@ -1,1 +1,1 @@
-![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Deployment](https://github.com/user-attachments/assets/921a7396-f217-462d-a7a1-597b92e36558)
+![CITIZEN_FOLDER_ARCHITECTURAL_DIAGRAMS-Deployment](https://github.com/user-attachments/assets/fcba685a-9472-4f5a-b807-a0c676064d12)

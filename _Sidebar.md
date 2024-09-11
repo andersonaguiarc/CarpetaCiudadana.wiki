@@ -10,6 +10,9 @@
 #### Requisitos No Funcionales - QoS
 * [Requisitos No funcionales](Requisitos-No-funcionales)
 ------------
+#### Decisiones de Arquitectura
+* [Decisiones de arquitectura](Decisiones-de-arquitectura)
+------------
 #### Diseño
 * [Catálogo de componentes de la solución](Catálogo-de-componentes-de-la-solución)
 * [Diseño de componentes de la solución](Diseño-lógico-de-la-solución)
@@ -17,7 +20,6 @@
 * [Diseño de secuencia de la solución](Diseño-de-secuencia-de-la-solución)
 * [Diseño de despliegue técnico de la solución](Diseño-de-despliegue-técnico-de-la-solución)
 * [Diagramas en formato editable](Diagramas-en-formato-editable)
-* [Decisiones de arquitectura](Decisiones-de-arquitectura)
 ------------
 #### Formatos
 * [F01 Glosario](Glosario)

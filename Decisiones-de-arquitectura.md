@@ -3,7 +3,7 @@
 | **ID**            | **Decisión de Arquitectura**                                |
 |-------------------|-------------------------------------------------------------|
 | [DA001](DA001)    | Implementar una arquitectura de microservicios.             |
-| DA002    | Utilizar RabbitMQ para comunicación basada en eventos.       |
+| [DA002](DA002)    | Utilizar RabbitMQ para comunicación basada en eventos.      |
 | DA003    | Cifrado de datos en reposo y en tránsito.                    |
 | DA004    | Escalabilidad horizontal de los microservicios.              |
 | DA005    | Implementar patrones de resiliencia como Circuit Breaker.    |

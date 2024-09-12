@@ -7,7 +7,6 @@
 | [DA003](DA003)    | Cifrado de datos en reposo y en tránsito.                   |
 | [DA004](DA004)    | Escalabilidad horizontal de los microservicios.             |
 | [DA005](DA005)    | Implementar patrones de resiliencia como Circuit Breaker.   |
-| DA006    | Arquitectura orientada a eventos.                            |
 | DA007    | Mantener la lógica de negocio segregada.                     |
 | DA008    | Almacenamiento distribuido para documentos.                  |
 | DA009    | Implementar un sistema centralizado de monitoreo y logging.  |

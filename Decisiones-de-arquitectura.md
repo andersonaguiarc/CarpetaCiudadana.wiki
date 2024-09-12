@@ -7,9 +7,6 @@
 | [DA003](DA003)    | Cifrado de datos en reposo y en tránsito.                   |
 | [DA004](DA004)    | Escalabilidad horizontal de los microservicios.             |
 | [DA005](DA005)    | Implementar patrones de resiliencia como Circuit Breaker.   |
-| DA007    | Mantener la lógica de negocio segregada.                     |
-| DA008    | Almacenamiento distribuido para documentos.                  |
-| DA009    | Implementar un sistema centralizado de monitoreo y logging.  |
-| DA010    | Implementar un servicio de auditoría.                        |
-| DA011    | Enfocarse en la usabilidad del sistema.                    |
-| DA012    | Implementar APIs estándar para interoperabilidad.            |
+| [DA006](DA006)    | Mantener la lógica de negocio segregada.                    |
+| DA007    | Almacenamiento distribuido para documentos.                          |
+| DA008    | Implementar APIs estándar para interoperabilidad.                    |

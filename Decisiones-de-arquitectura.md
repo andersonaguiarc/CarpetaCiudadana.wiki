@@ -8,5 +8,5 @@
 | [DA004](DA004)    | Escalabilidad horizontal de los microservicios.             |
 | [DA005](DA005)    | Implementar patrones de resiliencia como Circuit Breaker.   |
 | [DA006](DA006)    | Mantener la lógica de negocio segregada.                    |
-| DA007    | Almacenamiento distribuido para documentos.                          |
+| [DA007](DA007)    | Almacenamiento distribuido para documentos.                 |
 | DA008    | Implementar APIs estándar para interoperabilidad.                    |

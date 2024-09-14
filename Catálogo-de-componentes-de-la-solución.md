@@ -30,6 +30,7 @@
 | BIZ05 | EmailDocuments | Encargado de recibir los documentos que son enviados por medio de correo electrónico a la carpeta del ciudadano. Recibe los documentos desde el MailServer y los envía al servicio de Documents |
 | BIZ06 | Operators | Microservicio que entrega los recursos de cada operador requeridos para interoperar con ellos desde el front u otros microservicios en caso de que aplique  |
 |BIZ07| TransferCitizenConfirmation | Encargado de recibir las peticiones desde operadores terceros cuando confirman que han realizado el registro correctamente de un ciudadano transferido desde nuestro operador|
+| BIZ08 | ExternalCitizenRegister | Microservicio rest/json que recibe las solicitudes de transferencia de ciudadanos desde terceros hacia nuestro operador y encola el mensaje en el tópico ExternalCitizenToRegister |
 | DB01 | Citizens | Base de datos de del microservicio Citizens |
 | DB02 | Documents | Base de datos del microservicio Documents |
 | DB03 | Requests | Base de datos del microservicio DocumentsRequests |

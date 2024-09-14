@@ -10,3 +10,5 @@
 | [DA006](DA006)    | Mantener la lógica de negocio segregada.                    |
 | [DA007](DA007)    | Almacenamiento distribuido para documentos.                 |
 | [DA008](DA008)    | Implementar APIs estándar para interoperabilidad.           |
+| [DA009](DA009)    | Utilizar Docker como contenedor de microservicios y Kubernetes como orquestador. |
+| [DA010](DA010)    | Replicación de Instancias en Kubernetes Igual a 3. |
